@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>functions in js</title>
+</head>
+<body>
+    <script>
+       //function without parameters
+       function greet(){
+        //
+            console.log("hello , welcome");
+        }
+        greet();
+        greet();
+        greet();
+        greet();
+
+        // greeting in parameters
+        function greets(name){
+            console.log("Hello,"+ name);
+        }
+        greets("right");
+        greets("mary");
+        greets("amidi");
+
+
+        //arthemetic  inside parameters 
+        function addNumbers(a,b){
+            console.log(a+b);
+        }
+
+        addNumbers(10,5);
+        addNumbers(10,107);
+        /// 3 parameters inside a functions
+        function studentinfo(name,age,country){
+            console.log("Name:" + name);
+            console.log("age:" + age);
+            console.log("country:" + country);
+
+        }
+        studentinfo("right",25,"nigeria");
+
+        //fuction with a return values 
+        function add(a,b){
+            return a + b;
+        }
+
+        let result = add(10, 5);
+        console.log (result);
+
+        // reusable values of return output 
+        function adds(a,b){
+            return a+b;
+        }
+        let total=adds(10,5);
+        let finaltotal = total * 2;
+        console.log(finaltotal);
+
+        // trying to reuse the value of consloe.log()
+        function added(a,b){
+            console.log(a+b);
+        }
+        let answer= added(10,5);
+        console.log(answer);
+
+        // trying to reuse the value of consloe.log()
+                function addedreturn(a,b){
+            return(a+b);
+        }
+        let solution= addedreturn(10,5);
+        console.log(solution);
+
+        // what happens after  return
+        function checkAge(age){
+            if (age >= 18){
+                return "you are an adult";
+            } else {
+                return "you are a minor";
+            }
+        }
+        console.log(checkAge(20));
+        console.log(checkAge(15));
+        
+        function test(){
+            return "hello";
+            console.log("this will not be executed");
+        }
+        test();
+
+        function greet(name = "guest"){
+            console . log ("hello," + name);
+        }
+        greet("amindi");
+        greet();
+
+        const hi = function (name){
+            return "hello," + name;
+        } 
+        console . log (hi("amindi"));
+        
+        // arrow function //
+        const greeting = (name) => {
+            return "hello," + name;
+        }
+        console . log (greeting("amindi"));
+
+        // shorter arrow function//
+        const addNumber =(a,b) => a+b;
+        console . log (addNumber(10,5));
+        
+    </script>
+</body>
+</html>

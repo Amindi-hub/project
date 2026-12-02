@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple shopping cat</title>
+</head>
+<body>
+<script>
+    function calculateTotal(price,quantity){
+        return price * quantity;
+    }
+    function checkPayment(total, money){
+        if(money >= total){
+            return "payment successful";
+        }else{
+            return "insufficient funds";
+        }
+    }
+    let productPrice = 5000;
+    let quantity = 3;
+    let customerMoney = 20000;
+    let total = calculateTotal(productPrice,quantity);
+    console. log("total Price:" + total);
+    let paymentStatus = checkPayment(total,customerMoney);
+    console . log(paymentStatus);
+</script>    
+</body>
+</html>
